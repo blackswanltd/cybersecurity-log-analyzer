@@ -1,0 +1,12 @@
+{
+  "processed": 1071,
+  "valid": 1070,
+  "rejected": 1,
+  "outcomes": {
+    "failure": 160,
+    "success": 910
+  },
+  "alerts": 20,
+  "high": 10,
+  "medium": 10
+}

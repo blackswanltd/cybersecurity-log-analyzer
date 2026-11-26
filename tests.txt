@@ -1,0 +1,12 @@
+test_below_threshold (test_analyzer.Tests.test_below_threshold) ... ok
+test_expired_window (test_analyzer.Tests.test_expired_window) ... ok
+test_integration (test_analyzer.Tests.test_integration) ... ok
+test_invalid_ip (test_analyzer.Tests.test_invalid_ip) ... ok
+test_isolation (test_analyzer.Tests.test_isolation) ... ok
+test_success (test_analyzer.Tests.test_success) ... ok
+test_threshold (test_analyzer.Tests.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.023s
+
+OK

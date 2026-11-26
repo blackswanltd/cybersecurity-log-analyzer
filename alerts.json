@@ -1,0 +1,142 @@
+[
+  {
+    "timestamp": "2026-01-01T00:01:20+00:00",
+    "ip": "198.51.100.1",
+    "user": "demo0",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T00:02:00+00:00",
+    "ip": "198.51.100.1",
+    "user": "demo0",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T00:21:20+00:00",
+    "ip": "198.51.100.2",
+    "user": "demo1",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T00:22:00+00:00",
+    "ip": "198.51.100.2",
+    "user": "demo1",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T00:41:20+00:00",
+    "ip": "198.51.100.3",
+    "user": "demo2",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T00:42:00+00:00",
+    "ip": "198.51.100.3",
+    "user": "demo2",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T01:01:20+00:00",
+    "ip": "198.51.100.4",
+    "user": "demo3",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T01:02:00+00:00",
+    "ip": "198.51.100.4",
+    "user": "demo3",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T01:21:20+00:00",
+    "ip": "198.51.100.5",
+    "user": "demo4",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T01:22:00+00:00",
+    "ip": "198.51.100.5",
+    "user": "demo4",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T01:41:20+00:00",
+    "ip": "198.51.100.6",
+    "user": "demo5",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T01:42:00+00:00",
+    "ip": "198.51.100.6",
+    "user": "demo5",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T02:01:20+00:00",
+    "ip": "198.51.100.7",
+    "user": "demo6",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T02:02:00+00:00",
+    "ip": "198.51.100.7",
+    "user": "demo6",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T02:21:20+00:00",
+    "ip": "198.51.100.8",
+    "user": "demo7",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T02:22:00+00:00",
+    "ip": "198.51.100.8",
+    "user": "demo7",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T02:41:20+00:00",
+    "ip": "198.51.100.9",
+    "user": "demo8",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T02:42:00+00:00",
+    "ip": "198.51.100.9",
+    "user": "demo8",
+    "rule": "success_after_failures",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-01T03:01:20+00:00",
+    "ip": "198.51.100.10",
+    "user": "demo9",
+    "rule": "repeated_failures",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-01-01T03:02:00+00:00",
+    "ip": "198.51.100.10",
+    "user": "demo9",
+    "rule": "success_after_failures",
+    "severity": "high"
+  }
+]
